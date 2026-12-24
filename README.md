@@ -61,6 +61,8 @@ Inspect, customize, and reset every system prompt and strategy lens used by the 
 - Built-in deterministic benchmark suite (`gb-suite-v2.1`, 12 checks) under **System Intelligence**.
 
 ---
+<img width="2720" height="2960" alt="win_engine_architecture" src="https://github.com/user-attachments/assets/b730269d-3872-468a-94ea-f33e0d5821a2" />
+
 
 ## Tech Stack
 
