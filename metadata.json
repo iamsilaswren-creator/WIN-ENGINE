@@ -1,0 +1,6 @@
+{
+  "name": "WIN//ENGINE",
+  "description": "Universal Competitive Intelligence & Strategy Optimization Engine with autonomous grounded research, multi-perspective strategy synthesis, adversarial red-team cross-examination, seeded Monte Carlo simulation, and versioned master strategies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

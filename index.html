@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WIN//ENGINE — Competitive Intelligence & Strategy Optimization</title>
+    <meta
+      name="description"
+      content="Universal Competitive Intelligence & Strategy Optimization Engine with autonomous grounded research, multi-perspective strategy synthesis, adversarial cross-examination, seeded Monte Carlo simulation, and versioned master strategies."
+    />
+    <meta property="og:title" content="WIN//ENGINE — Competitive Intelligence & Strategy Optimization" />
+    <meta
+      property="og:description"
+      content="Autonomous research, red-team strategy cross-examination, seeded Monte Carlo simulation, and versioned master strategies."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..500&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem('win_engine_theme');
+          if (t === 'dark') {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

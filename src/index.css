@@ -1,0 +1,153 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  /* Executive Slate & Bone (Light Mode) */
+  --canvas: #F7F7F5;
+  --surface: #FFFFFF;
+  --surface-subtle: #F2F1EE;
+  --surface-hover: #F5F4F1;
+  --surface-input: #FFFFFF;
+  --border: #E5E4E0;
+  --border-strong: #CFCDC6;
+
+  --text-primary: #18181B;
+  --text-secondary: #3F3F46;
+  --text-muted: #6B7280;
+  --text-faint: #9CA3AF;
+
+  --accent: #15803D;
+  --accent-hover: #166534;
+  --accent-fg: #FFFFFF;
+  --accent-soft: rgba(21, 128, 61, 0.08);
+  --accent-secondary: #1E3A8A;
+  --accent-secondary-hover: #172554;
+  --accent-secondary-soft: rgba(30, 58, 138, 0.07);
+
+  --status-ok: #15803D;
+  --status-ok-bg: rgba(21, 128, 61, 0.07);
+  --status-warn: #B45309;
+  --status-warn-bg: rgba(180, 83, 9, 0.07);
+  --status-danger: #B91C1C;
+  --status-danger-bg: rgba(185, 28, 28, 0.07);
+  --status-info: #1E3A8A;
+
+  --chart-grid: #E5E4E0;
+  --chart-label: #6B7280;
+  --chart-series: #1E3A8A;
+  --chart-series-muted: #9CA3AF;
+  --chart-neg: #B45309;
+  --chart-dot-stroke: #FFFFFF;
+
+  --scrim: rgba(24, 24, 27, 0.45);
+  color-scheme: light;
+}
+
+.dark {
+  /* Obsidian Strategy Room (Dark Mode) */
+  --canvas: #0C0D0F;
+  --surface: #14161A;
+  --surface-subtle: #101216;
+  --surface-hover: #191C22;
+  --surface-input: #0F1115;
+  --border: rgba(255, 255, 255, 0.07);
+  --border-strong: rgba(255, 255, 255, 0.14);
+
+  --text-primary: #ECEEF2;
+  --text-secondary: #C5CAD3;
+  --text-muted: #8B919E;
+  --text-faint: #5D6370;
+
+  --accent: #7FA88C;
+  --accent-hover: #91B89D;
+  --accent-fg: #0C0D0F;
+  --accent-soft: rgba(127, 168, 140, 0.10);
+  --accent-secondary: #8AA3C4;
+  --accent-secondary-hover: #A2B7D3;
+  --accent-secondary-soft: rgba(138, 163, 196, 0.10);
+
+  --status-ok: #7FA88C;
+  --status-ok-bg: rgba(127, 168, 140, 0.08);
+  --status-warn: #C9A46B;
+  --status-warn-bg: rgba(201, 164, 107, 0.08);
+  --status-danger: #C87B7B;
+  --status-danger-bg: rgba(200, 123, 123, 0.08);
+  --status-info: #8AA3C4;
+
+  --chart-grid: rgba(255, 255, 255, 0.10);
+  --chart-label: #8B919E;
+  --chart-series: #7FA88C;
+  --chart-series-muted: #5D6370;
+  --chart-neg: #C9A46B;
+  --chart-dot-stroke: #14161A;
+
+  --scrim: rgba(0, 0, 0, 0.68);
+  color-scheme: dark;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--canvas);
+    color: var(--text-primary);
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  .dark body {
+    letter-spacing: 0.005em;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  button,
+  a,
+  select,
+  input,
+  textarea {
+    &:focus-visible {
+      outline: 2px solid var(--accent-secondary);
+      outline-offset: 2px;
+    }
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle hairlined scrollbars tuned to active scheme */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--canvas);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}
+
+::selection {
+  background: var(--accent-secondary-soft);
+  color: var(--text-primary);
+}
